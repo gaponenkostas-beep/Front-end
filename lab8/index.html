@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Montana Resort — Верстка HTML5 + CSS3</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO + HEADER -->
+  <section class="hero" id="top">
+    <header class="header">
+      <div class="container header__inner">
+        <nav class="nav" aria-label="Головна навігація">
+          <a href="#top" class="nav__link nav__link--active">Home</a>
+          <a href="#offers" class="nav__link">Rooms</a>
+          <a href="#about" class="nav__link">About</a>
+          <a href="#food" class="nav__link">Blog</a>
+          <a href="#vacation" class="nav__link">Pages</a>
+          <a href="#contact" class="nav__link">Contact</a>
+        </nav>
+
+        <a href="#top" class="logo" aria-label="Montana Resort">
+          <span class="logo__mark">M</span>
+          <span class="logo__title">Montana</span>
+          <span class="logo__sub">Resort</span>
+        </a>
+
+        <div class="header__right">
+          <div class="socials" aria-label="Соціальні мережі">
+            <a href="#contact" class="socials__item" aria-label="Facebook">f</a>
+            <a href="#contact" class="socials__item" aria-label="Twitter">𝕏</a>
+            <a href="#contact" class="socials__item" aria-label="Instagram">◎</a>
+          </div>
+          <button type="button" class="btn-book js-open-contact">Book A Room</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="hero__content container">
+      <div class="hero__text">
+        <h1 class="hero__title">Montana Resort</h1>
+        <p class="hero__subtitle">Unlock to enjoy the view of Martine</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="section about" id="about">
+    <div class="container about__grid">
+      <div class="about__info">
+        <span class="eyebrow">About Us</span>
+        <h2 class="section-title">A Luxuries Hotel<br />with Nature</h2>
+        <p class="body-text">
+          Suscipit libero pretium nullam potenti. Interdum, blandit phasellus consectetuer dolor ornare dapibus
+          venenatis tincidunt rhoncus ipsum felis et augue. Morbi vel risus lacus sed vulputate.
+        </p>
+        <a href="#offers" class="text-link">Learn More</a>
+      </div>
+
+      <div class="about__media">
+        <div class="about__img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
+            alt="Тераса курорту з видом на море"
+            class="about__img"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=900&q=80';"
+          />
+        </div>
+        <div class="about__img-wrap about__img-wrap--offset">
+          <img
+            src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80"
+            alt="Затишний інтер'єр кімнати відпочинку"
+            class="about__img"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80';"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ONGOING OFFERS -->
+  <section class="section offers" id="offers">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="eyebrow">Our Offers</span>
+        <h2 class="section-title">Ongoing Offers</h2>
+      </div>
+
+      <div class="offers__grid">
+        <article class="offer-card">
+          <div class="offer-card__thumb">
+            <img
+              src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80"
+              alt="Вілла біля басейну ввечері"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80';"
+            />
+          </div>
+          <h3 class="offer-card__title">Up to 35% savings on Club rooms and Suites</h3>
+          <ul class="offer-card__list">
+            <li>Luxaries condition</li>
+            <li>3 Adults &amp; 2 Children size</li>
+            <li>Sea view side</li>
+          </ul>
+          <button type="button" class="btn-outline js-open-contact">Book now</button>
+        </article>
+
+        <article class="offer-card">
+          <div class="offer-card__thumb">
+            <img
+              src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80"
+              alt="Світла тераса з видом на узбережжя"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80';"
+            />
+          </div>
+          <h3 class="offer-card__title">Up to 35% savings on Club rooms and Suites</h3>
+          <ul class="offer-card__list">
+            <li>Luxaries condition</li>
+            <li>3 Adults &amp; 2 Children size</li>
+            <li>Sea view side</li>
+          </ul>
+          <button type="button" class="btn-outline js-open-contact">Book now</button>
+        </article>
+
+        <article class="offer-card">
+          <div class="offer-card__thumb">
+            <img
+              src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80"
+              alt="Панорама курорту на схилі пагорба"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80';"
+            />
+          </div>
+          <h3 class="offer-card__title">Up to 35% savings on Club rooms and Suites</h3>
+          <ul class="offer-card__list">
+            <li>Luxaries condition</li>
+            <li>3 Adults &amp; 2 Children size</li>
+            <li>Sea view side</li>
+          </ul>
+          <button type="button" class="btn-outline js-open-contact">Book now</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VACATION PHOTO BANNER -->
+  <section class="vacation-banner" id="vacation">
+    <div class="container vacation-banner__inner">
+      <span class="eyebrow eyebrow--light">Montana Sea View</span>
+      <h2 class="vacation-banner__title">Relax and Enjoy your<br />Vacation</h2>
+    </div>
+  </section>
+
+  <!-- FOOD SECTION -->
+  <section class="section food" id="food">
+    <div class="container food__grid">
+      <div class="food__media">
+        <div class="food__img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80"
+            alt="Свіжий салат та апельсиновий сік"
+            class="food__img"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80';"
+          />
+        </div>
+        <div class="food__img-wrap food__img-wrap--offset">
+          <img
+            src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80"
+            alt="Сніданок та кава"
+            class="food__img"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80';"
+          />
+        </div>
+      </div>
+
+      <div class="food__info">
+        <span class="eyebrow">Delicious Food</span>
+        <h2 class="section-title">We Serve Fresh and<br />Delicious Food</h2>
+        <p class="body-text">
+          Suscipit libero pretium nullam potenti. Interdum, blandit phasellus consectetuer dolor ornare dapibus
+          venenatis tincidunt rhoncus ipsum felis et augue. Morbi vel risus lacus sed vulputate.
+        </p>
+        <a href="#contact" class="text-link">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="container footer__inner">
+      <p class="footer__copy">Montana Resort — Лабораторна робота №8 (HTML5 &amp; CSS3)</p>
+      <a href="#top" class="footer__top">Вгору ↑</a>
+    </div>
+  </footer>
+
+  <!-- МОДАЛЬНЕ ВІКНО КОНТАКТІВ ДЛЯ БРОНЮВАННЯ -->
+  <div class="modal" id="contactModal" aria-hidden="true">
+    <div class="modal__backdrop js-close-modal"></div>
+    <div class="modal__box modal__box--contact" role="dialog" aria-modal="true" aria-label="Контакти для бронювання">
+      <button type="button" class="modal__close js-close-modal" aria-label="Закрити вікно">&times;</button>
+      <span class="eyebrow">Reservation</span>
+      <h3 class="modal__title">Контакти Montana Resort</h3>
+      <p class="body-text">Зв'яжіться з нами для бронювання номерів та уточнення деталей:</p>
+      <ul class="contact-list">
+        <li><strong>Телефон:</strong> <a href="tel:+380487000000">+38 (048) 700-00-00</a></li>
+        <li><strong>Email:</strong> <a href="mailto:booking@montana-resort.example">booking@montana-resort.example</a></li>
+        <li><strong>Адреса:</strong> Курортний провулок, 12, Одеса</li>
+        <li><strong>Режим роботи:</strong> Цілодобово, 24/7</li>
+      </ul>
+      <button type="button" class="btn-book modal__btn js-close-modal">Закрити</button>
+    </div>
+  </div>
+
+  <script>
+    const contactModal = document.getElementById("contactModal");
+
+    function openModal(modal) {
+      modal.classList.add("modal--open");
+      modal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeModal(modal) {
+      modal.classList.remove("modal--open");
+      modal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    }
+
+    document.querySelectorAll(".js-open-contact").forEach((btn) => {
+      btn.addEventListener("click", () => openModal(contactModal));
+    });
+
+    document.querySelectorAll(".js-close-modal").forEach((el) => {
+      el.addEventListener("click", () => closeModal(contactModal));
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && contactModal.classList.contains("modal--open")) {
+        closeModal(contactModal);
+      }
+    });
+  </script>
+
+</body>
+</html>
