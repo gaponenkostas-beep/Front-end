@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Montana Resort — Верстка HTML5 + CSS3</title>
+  <title>Montana Resort — Готель та відпочинок біля моря</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -13,12 +13,12 @@
     <header class="header">
       <div class="container header__inner">
         <nav class="nav" aria-label="Головна навігація">
-          <a href="#top" class="nav__link nav__link--active">Home</a>
-          <a href="#offers" class="nav__link">Rooms</a>
-          <a href="#about" class="nav__link">About</a>
-          <a href="#food" class="nav__link">Blog</a>
-          <a href="#vacation" class="nav__link">Pages</a>
-          <a href="#contact" class="nav__link">Contact</a>
+          <a href="#top" class="nav__link nav__link--active">Головна</a>
+          <a href="#offers" class="nav__link">Номери</a>
+          <a href="#about" class="nav__link">Про нас</a>
+          <a href="#food" class="nav__link">Ресторан</a>
+          <a href="#vacation" class="nav__link">Галерея</a>
+          <a href="#contact" class="nav__link">Контакти</a>
         </nav>
 
         <a href="#top" class="logo" aria-label="Montana Resort">
@@ -28,12 +28,7 @@
         </a>
 
         <div class="header__right">
-          <div class="socials" aria-label="Соціальні мережі">
-            <a href="#contact" class="socials__item" aria-label="Facebook">f</a>
-            <a href="#contact" class="socials__item" aria-label="Twitter">𝕏</a>
-            <a href="#contact" class="socials__item" aria-label="Instagram">◎</a>
-          </div>
-          <button type="button" class="btn-book js-open-contact">Book A Room</button>
+          <button type="button" class="btn-book js-open-contact">Забронювати номер</button>
         </div>
       </div>
     </header>
@@ -41,7 +36,7 @@
     <div class="hero__content container">
       <div class="hero__text">
         <h1 class="hero__title">Montana Resort</h1>
-        <p class="hero__subtitle">Unlock to enjoy the view of Martine</p>
+        <p class="hero__subtitle">Відкрийте для себе затишний відпочинок на морському узбережжі</p>
       </div>
     </div>
   </section>
@@ -50,13 +45,14 @@
   <section class="section about" id="about">
     <div class="container about__grid">
       <div class="about__info">
-        <span class="eyebrow">About Us</span>
-        <h2 class="section-title">A Luxuries Hotel<br />with Nature</h2>
+        <span class="eyebrow">Про готель</span>
+        <h2 class="section-title">Розкішний готель<br />у гармонії з природою</h2>
         <p class="body-text">
-          Suscipit libero pretium nullam potenti. Interdum, blandit phasellus consectetuer dolor ornare dapibus
-          venenatis tincidunt rhoncus ipsum felis et augue. Morbi vel risus lacus sed vulputate.
+          Курортний комплекс Montana Resort розташований у мальовничій прибережній зоні серед зелених схилів
+          та чистого морського повітря. Ми поєднали сучасний комфорт номерів, панорамні тераси та спокійну
+          атмосферу для вашого ідеального відновлення.
         </p>
-        <a href="#offers" class="text-link">Learn More</a>
+        <a href="#offers" class="text-link">Дізнатися більше</a>
       </div>
 
       <div class="about__media">
@@ -84,8 +80,8 @@
   <section class="section offers" id="offers">
     <div class="container">
       <div class="section-header section-header--center">
-        <span class="eyebrow">Our Offers</span>
-        <h2 class="section-title">Ongoing Offers</h2>
+        <span class="eyebrow">Спеціальні пропозиції</span>
+        <h2 class="section-title">Актуальні пропозиції</h2>
       </div>
 
       <div class="offers__grid">
@@ -97,13 +93,13 @@
               onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80';"
             />
           </div>
-          <h3 class="offer-card__title">Up to 35% savings on Club rooms and Suites</h3>
+          <h3 class="offer-card__title">Знижка до 35% на номери класу Люкс та Клубні люкси</h3>
           <ul class="offer-card__list">
-            <li>Luxaries condition</li>
-            <li>3 Adults &amp; 2 Children size</li>
-            <li>Sea view side</li>
+            <li>Підвищений рівень комфорту</li>
+            <li>Розміщення до 3 дорослих і 2 дітей</li>
+            <li>Панорамний вид на море</li>
           </ul>
-          <button type="button" class="btn-outline js-open-contact">Book now</button>
+          <button type="button" class="btn-outline js-open-contact">Забронювати</button>
         </article>
 
         <article class="offer-card">
@@ -114,13 +110,13 @@
               onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80';"
             />
           </div>
-          <h3 class="offer-card__title">Up to 35% savings on Club rooms and Suites</h3>
+          <h3 class="offer-card__title">Сімейний вікенд на узбережжі зі сніданками</h3>
           <ul class="offer-card__list">
-            <li>Luxaries condition</li>
-            <li>3 Adults &amp; 2 Children size</li>
-            <li>Sea view side</li>
+            <li>Власна відкрита тераса</li>
+            <li>Розміщення до 3 дорослих і 2 дітей</li>
+            <li>Вільний доступ до басейну</li>
           </ul>
-          <button type="button" class="btn-outline js-open-contact">Book now</button>
+          <button type="button" class="btn-outline js-open-contact">Забронювати</button>
         </article>
 
         <article class="offer-card">
@@ -131,13 +127,13 @@
               onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80';"
             />
           </div>
-          <h3 class="offer-card__title">Up to 35% savings on Club rooms and Suites</h3>
+          <h3 class="offer-card__title">Раннє бронювання літнього сезону зі знижкою</h3>
           <ul class="offer-card__list">
-            <li>Luxaries condition</li>
-            <li>3 Adults &amp; 2 Children size</li>
-            <li>Sea view side</li>
+            <li>Гнучкі умови перенесення дат</li>
+            <li>Розміщення до 3 дорослих і 2 дітей</li>
+            <li>Перша лінія біля моря</li>
           </ul>
-          <button type="button" class="btn-outline js-open-contact">Book now</button>
+          <button type="button" class="btn-outline js-open-contact">Забронювати</button>
         </article>
       </div>
     </div>
@@ -146,8 +142,8 @@
   <!-- VACATION PHOTO BANNER -->
   <section class="vacation-banner" id="vacation">
     <div class="container vacation-banner__inner">
-      <span class="eyebrow eyebrow--light">Montana Sea View</span>
-      <h2 class="vacation-banner__title">Relax and Enjoy your<br />Vacation</h2>
+      <span class="eyebrow eyebrow--light">Панорама узбережжя</span>
+      <h2 class="vacation-banner__title">Відпочивайте та насолоджуйтесь<br />своєю відпусткою</h2>
     </div>
   </section>
 
@@ -174,13 +170,13 @@
       </div>
 
       <div class="food__info">
-        <span class="eyebrow">Delicious Food</span>
-        <h2 class="section-title">We Serve Fresh and<br />Delicious Food</h2>
+        <span class="eyebrow">Ресторан готелю</span>
+        <h2 class="section-title">Ми подаємо свіжі та<br />вишукані страви</h2>
         <p class="body-text">
-          Suscipit libero pretium nullam potenti. Interdum, blandit phasellus consectetuer dolor ornare dapibus
-          venenatis tincidunt rhoncus ipsum felis et augue. Morbi vel risus lacus sed vulputate.
+          Щоранку наші кухарі готують сніданки та авторські страви зі свіжих фермерських продуктів і локальних
+          морепродуктів. Ви можете насолодитися кавою з видом на море або замовити вечерю прямо на терасу.
         </p>
-        <a href="#contact" class="text-link">Learn More</a>
+        <a href="#contact" class="text-link">Переглянути контакти</a>
       </div>
     </div>
   </section>
@@ -198,7 +194,7 @@
     <div class="modal__backdrop js-close-modal"></div>
     <div class="modal__box modal__box--contact" role="dialog" aria-modal="true" aria-label="Контакти для бронювання">
       <button type="button" class="modal__close js-close-modal" aria-label="Закрити вікно">&times;</button>
-      <span class="eyebrow">Reservation</span>
+      <span class="eyebrow">Бронювання</span>
       <h3 class="modal__title">Контакти Montana Resort</h3>
       <p class="body-text">Зв'яжіться з нами для бронювання номерів та уточнення деталей:</p>
       <ul class="contact-list">
